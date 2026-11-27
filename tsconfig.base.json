@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "composite": true,
+    "declaration": true,
+    "noEmit": false,
+    "skipLibCheck": true
+  }
+}
